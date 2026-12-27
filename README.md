@@ -2,11 +2,22 @@
 
 ![Product Management REST API by Siddhesh Bhujbal](docs/product-api-banner.jpg)
 
-[View six Postman responses](docs/gallery.md)
+
 
 A Java backend for managing product names, prices and stock quantities. Five REST endpoints support creating a product, listing the catalog, retrieving one record, updating it and deleting it.
 
 [API examples](docs/api.md) · [Postman collection](postman/products.postman_collection.json) · [Database schema](database/schema.sql)
+
+
+## API Preview
+
+| Create Product | Get All Products |
+|---|---|
+| ![Create Product](docs/screenshots/01-create-product.png) | ![Get All Products](docs/screenshots/02-get-all-products.png) |
+| **Update Product** | **Exception Handling** |
+| ![Update Product](docs/screenshots/04-update-product.png) | ![Exception Handling](docs/screenshots/06-product-not-found.png) |
+
+[View all six Postman screenshots](docs/gallery.md)
 
 ## Follow a price change
 
